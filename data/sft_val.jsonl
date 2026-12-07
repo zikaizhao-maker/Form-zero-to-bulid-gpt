@@ -1,0 +1,384 @@
+{"record_id": "0-0-6", "field": "city", "style": "get", "prompt": "Record: city=oslo, fruit=pear, color=black\nGet city.\nAnswer: ", "answer": "oslo"}
+{"record_id": "0-0-6", "field": "city", "style": "only", "prompt": "Data: city=oslo / color=black / fruit=pear\nReturn only the city.\nAnswer: ", "answer": "oslo"}
+{"record_id": "0-0-6", "field": "fruit", "style": "get", "prompt": "Record: city=oslo, color=black, fruit=pear\nGet fruit.\nAnswer: ", "answer": "pear"}
+{"record_id": "0-0-6", "field": "fruit", "style": "only", "prompt": "Data: fruit=pear / city=oslo / color=black\nReturn only the fruit.\nAnswer: ", "answer": "pear"}
+{"record_id": "0-0-6", "field": "color", "style": "get", "prompt": "Record: fruit=pear, city=oslo, color=black\nGet color.\nAnswer: ", "answer": "black"}
+{"record_id": "0-0-6", "field": "color", "style": "only", "prompt": "Data: fruit=pear / color=black / city=oslo\nReturn only the color.\nAnswer: ", "answer": "black"}
+{"record_id": "0-1-5", "field": "city", "style": "get", "prompt": "Record: city=oslo, color=green, fruit=apple\nGet city.\nAnswer: ", "answer": "oslo"}
+{"record_id": "0-1-5", "field": "city", "style": "only", "prompt": "Data: fruit=apple / city=oslo / color=green\nReturn only the city.\nAnswer: ", "answer": "oslo"}
+{"record_id": "0-1-5", "field": "fruit", "style": "get", "prompt": "Record: fruit=apple, city=oslo, color=green\nGet fruit.\nAnswer: ", "answer": "apple"}
+{"record_id": "0-1-5", "field": "fruit", "style": "only", "prompt": "Data: fruit=apple / color=green / city=oslo\nReturn only the fruit.\nAnswer: ", "answer": "apple"}
+{"record_id": "0-1-5", "field": "color", "style": "get", "prompt": "Record: fruit=apple, color=green, city=oslo\nGet color.\nAnswer: ", "answer": "green"}
+{"record_id": "0-1-5", "field": "color", "style": "only", "prompt": "Data: color=green / city=oslo / fruit=apple\nReturn only the color.\nAnswer: ", "answer": "green"}
+{"record_id": "0-2-4", "field": "city", "style": "get", "prompt": "Record: fruit=mango, city=oslo, color=gray\nGet city.\nAnswer: ", "answer": "oslo"}
+{"record_id": "0-2-4", "field": "city", "style": "only", "prompt": "Data: fruit=mango / color=gray / city=oslo\nReturn only the city.\nAnswer: ", "answer": "oslo"}
+{"record_id": "0-2-4", "field": "fruit", "style": "get", "prompt": "Record: fruit=mango, color=gray, city=oslo\nGet fruit.\nAnswer: ", "answer": "mango"}
+{"record_id": "0-2-4", "field": "fruit", "style": "only", "prompt": "Data: color=gray / city=oslo / fruit=mango\nReturn only the fruit.\nAnswer: ", "answer": "mango"}
+{"record_id": "0-2-4", "field": "color", "style": "get", "prompt": "Record: color=gray, city=oslo, fruit=mango\nGet color.\nAnswer: ", "answer": "gray"}
+{"record_id": "0-2-4", "field": "color", "style": "only", "prompt": "Data: color=gray / fruit=mango / city=oslo\nReturn only the color.\nAnswer: ", "answer": "gray"}
+{"record_id": "0-3-3", "field": "city", "style": "get", "prompt": "Record: fruit=plum, color=pink, city=oslo\nGet city.\nAnswer: ", "answer": "oslo"}
+{"record_id": "0-3-3", "field": "city", "style": "only", "prompt": "Data: color=pink / city=oslo / fruit=plum\nReturn only the city.\nAnswer: ", "answer": "oslo"}
+{"record_id": "0-3-3", "field": "fruit", "style": "get", "prompt": "Record: color=pink, city=oslo, fruit=plum\nGet fruit.\nAnswer: ", "answer": "plum"}
+{"record_id": "0-3-3", "field": "fruit", "style": "only", "prompt": "Data: color=pink / fruit=plum / city=oslo\nReturn only the fruit.\nAnswer: ", "answer": "plum"}
+{"record_id": "0-3-3", "field": "color", "style": "get", "prompt": "Record: color=pink, fruit=plum, city=oslo\nGet color.\nAnswer: ", "answer": "pink"}
+{"record_id": "0-3-3", "field": "color", "style": "only", "prompt": "Data: city=oslo / fruit=plum / color=pink\nReturn only the color.\nAnswer: ", "answer": "pink"}
+{"record_id": "0-4-2", "field": "city", "style": "get", "prompt": "Record: color=gold, city=oslo, fruit=lime\nGet city.\nAnswer: ", "answer": "oslo"}
+{"record_id": "0-4-2", "field": "city", "style": "only", "prompt": "Data: color=gold / fruit=lime / city=oslo\nReturn only the city.\nAnswer: ", "answer": "oslo"}
+{"record_id": "0-4-2", "field": "fruit", "style": "get", "prompt": "Record: color=gold, fruit=lime, city=oslo\nGet fruit.\nAnswer: ", "answer": "lime"}
+{"record_id": "0-4-2", "field": "fruit", "style": "only", "prompt": "Data: city=oslo / fruit=lime / color=gold\nReturn only the fruit.\nAnswer: ", "answer": "lime"}
+{"record_id": "0-4-2", "field": "color", "style": "get", "prompt": "Record: city=oslo, fruit=lime, color=gold\nGet color.\nAnswer: ", "answer": "gold"}
+{"record_id": "0-4-2", "field": "color", "style": "only", "prompt": "Data: city=oslo / color=gold / fruit=lime\nReturn only the color.\nAnswer: ", "answer": "gold"}
+{"record_id": "0-5-1", "field": "city", "style": "get", "prompt": "Record: color=blue, fruit=peach, city=oslo\nGet city.\nAnswer: ", "answer": "oslo"}
+{"record_id": "0-5-1", "field": "city", "style": "only", "prompt": "Data: city=oslo / fruit=peach / color=blue\nReturn only the city.\nAnswer: ", "answer": "oslo"}
+{"record_id": "0-5-1", "field": "fruit", "style": "get", "prompt": "Record: city=oslo, fruit=peach, color=blue\nGet fruit.\nAnswer: ", "answer": "peach"}
+{"record_id": "0-5-1", "field": "fruit", "style": "only", "prompt": "Data: city=oslo / color=blue / fruit=peach\nReturn only the fruit.\nAnswer: ", "answer": "peach"}
+{"record_id": "0-5-1", "field": "color", "style": "get", "prompt": "Record: city=oslo, color=blue, fruit=peach\nGet color.\nAnswer: ", "answer": "blue"}
+{"record_id": "0-5-1", "field": "color", "style": "only", "prompt": "Data: fruit=peach / city=oslo / color=blue\nReturn only the color.\nAnswer: ", "answer": "blue"}
+{"record_id": "0-6-0", "field": "city", "style": "get", "prompt": "Record: city=oslo, fruit=kiwi, color=red\nGet city.\nAnswer: ", "answer": "oslo"}
+{"record_id": "0-6-0", "field": "city", "style": "only", "prompt": "Data: city=oslo / color=red / fruit=kiwi\nReturn only the city.\nAnswer: ", "answer": "oslo"}
+{"record_id": "0-6-0", "field": "fruit", "style": "get", "prompt": "Record: city=oslo, color=red, fruit=kiwi\nGet fruit.\nAnswer: ", "answer": "kiwi"}
+{"record_id": "0-6-0", "field": "fruit", "style": "only", "prompt": "Data: fruit=kiwi / city=oslo / color=red\nReturn only the fruit.\nAnswer: ", "answer": "kiwi"}
+{"record_id": "0-6-0", "field": "color", "style": "get", "prompt": "Record: fruit=kiwi, city=oslo, color=red\nGet color.\nAnswer: ", "answer": "red"}
+{"record_id": "0-6-0", "field": "color", "style": "only", "prompt": "Data: fruit=kiwi / color=red / city=oslo\nReturn only the color.\nAnswer: ", "answer": "red"}
+{"record_id": "0-7-7", "field": "city", "style": "get", "prompt": "Record: fruit=grape, color=white, city=oslo\nGet city.\nAnswer: ", "answer": "oslo"}
+{"record_id": "0-7-7", "field": "city", "style": "only", "prompt": "Data: color=white / city=oslo / fruit=grape\nReturn only the city.\nAnswer: ", "answer": "oslo"}
+{"record_id": "0-7-7", "field": "fruit", "style": "get", "prompt": "Record: color=white, city=oslo, fruit=grape\nGet fruit.\nAnswer: ", "answer": "grape"}
+{"record_id": "0-7-7", "field": "fruit", "style": "only", "prompt": "Data: color=white / fruit=grape / city=oslo\nReturn only the fruit.\nAnswer: ", "answer": "grape"}
+{"record_id": "0-7-7", "field": "color", "style": "get", "prompt": "Record: color=white, fruit=grape, city=oslo\nGet color.\nAnswer: ", "answer": "white"}
+{"record_id": "0-7-7", "field": "color", "style": "only", "prompt": "Data: city=oslo / fruit=grape / color=white\nReturn only the color.\nAnswer: ", "answer": "white"}
+{"record_id": "1-0-5", "field": "city", "style": "get", "prompt": "Record: city=tokyo, fruit=pear, color=green\nGet city.\nAnswer: ", "answer": "tokyo"}
+{"record_id": "1-0-5", "field": "city", "style": "only", "prompt": "Data: city=tokyo / color=green / fruit=pear\nReturn only the city.\nAnswer: ", "answer": "tokyo"}
+{"record_id": "1-0-5", "field": "fruit", "style": "get", "prompt": "Record: city=tokyo, color=green, fruit=pear\nGet fruit.\nAnswer: ", "answer": "pear"}
+{"record_id": "1-0-5", "field": "fruit", "style": "only", "prompt": "Data: fruit=pear / city=tokyo / color=green\nReturn only the fruit.\nAnswer: ", "answer": "pear"}
+{"record_id": "1-0-5", "field": "color", "style": "get", "prompt": "Record: fruit=pear, city=tokyo, color=green\nGet color.\nAnswer: ", "answer": "green"}
+{"record_id": "1-0-5", "field": "color", "style": "only", "prompt": "Data: fruit=pear / color=green / city=tokyo\nReturn only the color.\nAnswer: ", "answer": "green"}
+{"record_id": "1-1-4", "field": "city", "style": "get", "prompt": "Record: city=tokyo, color=gray, fruit=apple\nGet city.\nAnswer: ", "answer": "tokyo"}
+{"record_id": "1-1-4", "field": "city", "style": "only", "prompt": "Data: fruit=apple / city=tokyo / color=gray\nReturn only the city.\nAnswer: ", "answer": "tokyo"}
+{"record_id": "1-1-4", "field": "fruit", "style": "get", "prompt": "Record: fruit=apple, city=tokyo, color=gray\nGet fruit.\nAnswer: ", "answer": "apple"}
+{"record_id": "1-1-4", "field": "fruit", "style": "only", "prompt": "Data: fruit=apple / color=gray / city=tokyo\nReturn only the fruit.\nAnswer: ", "answer": "apple"}
+{"record_id": "1-1-4", "field": "color", "style": "get", "prompt": "Record: fruit=apple, color=gray, city=tokyo\nGet color.\nAnswer: ", "answer": "gray"}
+{"record_id": "1-1-4", "field": "color", "style": "only", "prompt": "Data: color=gray / city=tokyo / fruit=apple\nReturn only the color.\nAnswer: ", "answer": "gray"}
+{"record_id": "1-2-3", "field": "city", "style": "get", "prompt": "Record: fruit=mango, city=tokyo, color=pink\nGet city.\nAnswer: ", "answer": "tokyo"}
+{"record_id": "1-2-3", "field": "city", "style": "only", "prompt": "Data: fruit=mango / color=pink / city=tokyo\nReturn only the city.\nAnswer: ", "answer": "tokyo"}
+{"record_id": "1-2-3", "field": "fruit", "style": "get", "prompt": "Record: fruit=mango, color=pink, city=tokyo\nGet fruit.\nAnswer: ", "answer": "mango"}
+{"record_id": "1-2-3", "field": "fruit", "style": "only", "prompt": "Data: color=pink / city=tokyo / fruit=mango\nReturn only the fruit.\nAnswer: ", "answer": "mango"}
+{"record_id": "1-2-3", "field": "color", "style": "get", "prompt": "Record: color=pink, city=tokyo, fruit=mango\nGet color.\nAnswer: ", "answer": "pink"}
+{"record_id": "1-2-3", "field": "color", "style": "only", "prompt": "Data: color=pink / fruit=mango / city=tokyo\nReturn only the color.\nAnswer: ", "answer": "pink"}
+{"record_id": "1-3-2", "field": "city", "style": "get", "prompt": "Record: fruit=plum, color=gold, city=tokyo\nGet city.\nAnswer: ", "answer": "tokyo"}
+{"record_id": "1-3-2", "field": "city", "style": "only", "prompt": "Data: color=gold / city=tokyo / fruit=plum\nReturn only the city.\nAnswer: ", "answer": "tokyo"}
+{"record_id": "1-3-2", "field": "fruit", "style": "get", "prompt": "Record: color=gold, city=tokyo, fruit=plum\nGet fruit.\nAnswer: ", "answer": "plum"}
+{"record_id": "1-3-2", "field": "fruit", "style": "only", "prompt": "Data: color=gold / fruit=plum / city=tokyo\nReturn only the fruit.\nAnswer: ", "answer": "plum"}
+{"record_id": "1-3-2", "field": "color", "style": "get", "prompt": "Record: color=gold, fruit=plum, city=tokyo\nGet color.\nAnswer: ", "answer": "gold"}
+{"record_id": "1-3-2", "field": "color", "style": "only", "prompt": "Data: city=tokyo / fruit=plum / color=gold\nReturn only the color.\nAnswer: ", "answer": "gold"}
+{"record_id": "1-4-1", "field": "city", "style": "get", "prompt": "Record: color=blue, city=tokyo, fruit=lime\nGet city.\nAnswer: ", "answer": "tokyo"}
+{"record_id": "1-4-1", "field": "city", "style": "only", "prompt": "Data: color=blue / fruit=lime / city=tokyo\nReturn only the city.\nAnswer: ", "answer": "tokyo"}
+{"record_id": "1-4-1", "field": "fruit", "style": "get", "prompt": "Record: color=blue, fruit=lime, city=tokyo\nGet fruit.\nAnswer: ", "answer": "lime"}
+{"record_id": "1-4-1", "field": "fruit", "style": "only", "prompt": "Data: city=tokyo / fruit=lime / color=blue\nReturn only the fruit.\nAnswer: ", "answer": "lime"}
+{"record_id": "1-4-1", "field": "color", "style": "get", "prompt": "Record: city=tokyo, fruit=lime, color=blue\nGet color.\nAnswer: ", "answer": "blue"}
+{"record_id": "1-4-1", "field": "color", "style": "only", "prompt": "Data: city=tokyo / color=blue / fruit=lime\nReturn only the color.\nAnswer: ", "answer": "blue"}
+{"record_id": "1-5-0", "field": "city", "style": "get", "prompt": "Record: color=red, fruit=peach, city=tokyo\nGet city.\nAnswer: ", "answer": "tokyo"}
+{"record_id": "1-5-0", "field": "city", "style": "only", "prompt": "Data: city=tokyo / fruit=peach / color=red\nReturn only the city.\nAnswer: ", "answer": "tokyo"}
+{"record_id": "1-5-0", "field": "fruit", "style": "get", "prompt": "Record: city=tokyo, fruit=peach, color=red\nGet fruit.\nAnswer: ", "answer": "peach"}
+{"record_id": "1-5-0", "field": "fruit", "style": "only", "prompt": "Data: city=tokyo / color=red / fruit=peach\nReturn only the fruit.\nAnswer: ", "answer": "peach"}
+{"record_id": "1-5-0", "field": "color", "style": "get", "prompt": "Record: city=tokyo, color=red, fruit=peach\nGet color.\nAnswer: ", "answer": "red"}
+{"record_id": "1-5-0", "field": "color", "style": "only", "prompt": "Data: fruit=peach / city=tokyo / color=red\nReturn only the color.\nAnswer: ", "answer": "red"}
+{"record_id": "1-6-7", "field": "city", "style": "get", "prompt": "Record: fruit=kiwi, city=tokyo, color=white\nGet city.\nAnswer: ", "answer": "tokyo"}
+{"record_id": "1-6-7", "field": "city", "style": "only", "prompt": "Data: fruit=kiwi / color=white / city=tokyo\nReturn only the city.\nAnswer: ", "answer": "tokyo"}
+{"record_id": "1-6-7", "field": "fruit", "style": "get", "prompt": "Record: fruit=kiwi, color=white, city=tokyo\nGet fruit.\nAnswer: ", "answer": "kiwi"}
+{"record_id": "1-6-7", "field": "fruit", "style": "only", "prompt": "Data: color=white / city=tokyo / fruit=kiwi\nReturn only the fruit.\nAnswer: ", "answer": "kiwi"}
+{"record_id": "1-6-7", "field": "color", "style": "get", "prompt": "Record: color=white, city=tokyo, fruit=kiwi\nGet color.\nAnswer: ", "answer": "white"}
+{"record_id": "1-6-7", "field": "color", "style": "only", "prompt": "Data: color=white / fruit=kiwi / city=tokyo\nReturn only the color.\nAnswer: ", "answer": "white"}
+{"record_id": "1-7-6", "field": "city", "style": "get", "prompt": "Record: fruit=grape, color=black, city=tokyo\nGet city.\nAnswer: ", "answer": "tokyo"}
+{"record_id": "1-7-6", "field": "city", "style": "only", "prompt": "Data: color=black / city=tokyo / fruit=grape\nReturn only the city.\nAnswer: ", "answer": "tokyo"}
+{"record_id": "1-7-6", "field": "fruit", "style": "get", "prompt": "Record: color=black, city=tokyo, fruit=grape\nGet fruit.\nAnswer: ", "answer": "grape"}
+{"record_id": "1-7-6", "field": "fruit", "style": "only", "prompt": "Data: color=black / fruit=grape / city=tokyo\nReturn only the fruit.\nAnswer: ", "answer": "grape"}
+{"record_id": "1-7-6", "field": "color", "style": "get", "prompt": "Record: color=black, fruit=grape, city=tokyo\nGet color.\nAnswer: ", "answer": "black"}
+{"record_id": "1-7-6", "field": "color", "style": "only", "prompt": "Data: city=tokyo / fruit=grape / color=black\nReturn only the color.\nAnswer: ", "answer": "black"}
+{"record_id": "2-0-4", "field": "city", "style": "get", "prompt": "Record: city=rome, fruit=pear, color=gray\nGet city.\nAnswer: ", "answer": "rome"}
+{"record_id": "2-0-4", "field": "city", "style": "only", "prompt": "Data: city=rome / color=gray / fruit=pear\nReturn only the city.\nAnswer: ", "answer": "rome"}
+{"record_id": "2-0-4", "field": "fruit", "style": "get", "prompt": "Record: city=rome, color=gray, fruit=pear\nGet fruit.\nAnswer: ", "answer": "pear"}
+{"record_id": "2-0-4", "field": "fruit", "style": "only", "prompt": "Data: fruit=pear / city=rome / color=gray\nReturn only the fruit.\nAnswer: ", "answer": "pear"}
+{"record_id": "2-0-4", "field": "color", "style": "get", "prompt": "Record: fruit=pear, city=rome, color=gray\nGet color.\nAnswer: ", "answer": "gray"}
+{"record_id": "2-0-4", "field": "color", "style": "only", "prompt": "Data: fruit=pear / color=gray / city=rome\nReturn only the color.\nAnswer: ", "answer": "gray"}
+{"record_id": "2-1-3", "field": "city", "style": "get", "prompt": "Record: city=rome, color=pink, fruit=apple\nGet city.\nAnswer: ", "answer": "rome"}
+{"record_id": "2-1-3", "field": "city", "style": "only", "prompt": "Data: fruit=apple / city=rome / color=pink\nReturn only the city.\nAnswer: ", "answer": "rome"}
+{"record_id": "2-1-3", "field": "fruit", "style": "get", "prompt": "Record: fruit=apple, city=rome, color=pink\nGet fruit.\nAnswer: ", "answer": "apple"}
+{"record_id": "2-1-3", "field": "fruit", "style": "only", "prompt": "Data: fruit=apple / color=pink / city=rome\nReturn only the fruit.\nAnswer: ", "answer": "apple"}
+{"record_id": "2-1-3", "field": "color", "style": "get", "prompt": "Record: fruit=apple, color=pink, city=rome\nGet color.\nAnswer: ", "answer": "pink"}
+{"record_id": "2-1-3", "field": "color", "style": "only", "prompt": "Data: color=pink / city=rome / fruit=apple\nReturn only the color.\nAnswer: ", "answer": "pink"}
+{"record_id": "2-2-2", "field": "city", "style": "get", "prompt": "Record: fruit=mango, city=rome, color=gold\nGet city.\nAnswer: ", "answer": "rome"}
+{"record_id": "2-2-2", "field": "city", "style": "only", "prompt": "Data: fruit=mango / color=gold / city=rome\nReturn only the city.\nAnswer: ", "answer": "rome"}
+{"record_id": "2-2-2", "field": "fruit", "style": "get", "prompt": "Record: fruit=mango, color=gold, city=rome\nGet fruit.\nAnswer: ", "answer": "mango"}
+{"record_id": "2-2-2", "field": "fruit", "style": "only", "prompt": "Data: color=gold / city=rome / fruit=mango\nReturn only the fruit.\nAnswer: ", "answer": "mango"}
+{"record_id": "2-2-2", "field": "color", "style": "get", "prompt": "Record: color=gold, city=rome, fruit=mango\nGet color.\nAnswer: ", "answer": "gold"}
+{"record_id": "2-2-2", "field": "color", "style": "only", "prompt": "Data: color=gold / fruit=mango / city=rome\nReturn only the color.\nAnswer: ", "answer": "gold"}
+{"record_id": "2-3-1", "field": "city", "style": "get", "prompt": "Record: fruit=plum, color=blue, city=rome\nGet city.\nAnswer: ", "answer": "rome"}
+{"record_id": "2-3-1", "field": "city", "style": "only", "prompt": "Data: color=blue / city=rome / fruit=plum\nReturn only the city.\nAnswer: ", "answer": "rome"}
+{"record_id": "2-3-1", "field": "fruit", "style": "get", "prompt": "Record: color=blue, city=rome, fruit=plum\nGet fruit.\nAnswer: ", "answer": "plum"}
+{"record_id": "2-3-1", "field": "fruit", "style": "only", "prompt": "Data: color=blue / fruit=plum / city=rome\nReturn only the fruit.\nAnswer: ", "answer": "plum"}
+{"record_id": "2-3-1", "field": "color", "style": "get", "prompt": "Record: color=blue, fruit=plum, city=rome\nGet color.\nAnswer: ", "answer": "blue"}
+{"record_id": "2-3-1", "field": "color", "style": "only", "prompt": "Data: city=rome / fruit=plum / color=blue\nReturn only the color.\nAnswer: ", "answer": "blue"}
+{"record_id": "2-4-0", "field": "city", "style": "get", "prompt": "Record: color=red, city=rome, fruit=lime\nGet city.\nAnswer: ", "answer": "rome"}
+{"record_id": "2-4-0", "field": "city", "style": "only", "prompt": "Data: color=red / fruit=lime / city=rome\nReturn only the city.\nAnswer: ", "answer": "rome"}
+{"record_id": "2-4-0", "field": "fruit", "style": "get", "prompt": "Record: color=red, fruit=lime, city=rome\nGet fruit.\nAnswer: ", "answer": "lime"}
+{"record_id": "2-4-0", "field": "fruit", "style": "only", "prompt": "Data: city=rome / fruit=lime / color=red\nReturn only the fruit.\nAnswer: ", "answer": "lime"}
+{"record_id": "2-4-0", "field": "color", "style": "get", "prompt": "Record: city=rome, fruit=lime, color=red\nGet color.\nAnswer: ", "answer": "red"}
+{"record_id": "2-4-0", "field": "color", "style": "only", "prompt": "Data: city=rome / color=red / fruit=lime\nReturn only the color.\nAnswer: ", "answer": "red"}
+{"record_id": "2-5-7", "field": "city", "style": "get", "prompt": "Record: city=rome, color=white, fruit=peach\nGet city.\nAnswer: ", "answer": "rome"}
+{"record_id": "2-5-7", "field": "city", "style": "only", "prompt": "Data: fruit=peach / city=rome / color=white\nReturn only the city.\nAnswer: ", "answer": "rome"}
+{"record_id": "2-5-7", "field": "fruit", "style": "get", "prompt": "Record: fruit=peach, city=rome, color=white\nGet fruit.\nAnswer: ", "answer": "peach"}
+{"record_id": "2-5-7", "field": "fruit", "style": "only", "prompt": "Data: fruit=peach / color=white / city=rome\nReturn only the fruit.\nAnswer: ", "answer": "peach"}
+{"record_id": "2-5-7", "field": "color", "style": "get", "prompt": "Record: fruit=peach, color=white, city=rome\nGet color.\nAnswer: ", "answer": "white"}
+{"record_id": "2-5-7", "field": "color", "style": "only", "prompt": "Data: color=white / city=rome / fruit=peach\nReturn only the color.\nAnswer: ", "answer": "white"}
+{"record_id": "2-6-6", "field": "city", "style": "get", "prompt": "Record: fruit=kiwi, city=rome, color=black\nGet city.\nAnswer: ", "answer": "rome"}
+{"record_id": "2-6-6", "field": "city", "style": "only", "prompt": "Data: fruit=kiwi / color=black / city=rome\nReturn only the city.\nAnswer: ", "answer": "rome"}
+{"record_id": "2-6-6", "field": "fruit", "style": "get", "prompt": "Record: fruit=kiwi, color=black, city=rome\nGet fruit.\nAnswer: ", "answer": "kiwi"}
+{"record_id": "2-6-6", "field": "fruit", "style": "only", "prompt": "Data: color=black / city=rome / fruit=kiwi\nReturn only the fruit.\nAnswer: ", "answer": "kiwi"}
+{"record_id": "2-6-6", "field": "color", "style": "get", "prompt": "Record: color=black, city=rome, fruit=kiwi\nGet color.\nAnswer: ", "answer": "black"}
+{"record_id": "2-6-6", "field": "color", "style": "only", "prompt": "Data: color=black / fruit=kiwi / city=rome\nReturn only the color.\nAnswer: ", "answer": "black"}
+{"record_id": "2-7-5", "field": "city", "style": "get", "prompt": "Record: fruit=grape, color=green, city=rome\nGet city.\nAnswer: ", "answer": "rome"}
+{"record_id": "2-7-5", "field": "city", "style": "only", "prompt": "Data: color=green / city=rome / fruit=grape\nReturn only the city.\nAnswer: ", "answer": "rome"}
+{"record_id": "2-7-5", "field": "fruit", "style": "get", "prompt": "Record: color=green, city=rome, fruit=grape\nGet fruit.\nAnswer: ", "answer": "grape"}
+{"record_id": "2-7-5", "field": "fruit", "style": "only", "prompt": "Data: color=green / fruit=grape / city=rome\nReturn only the fruit.\nAnswer: ", "answer": "grape"}
+{"record_id": "2-7-5", "field": "color", "style": "get", "prompt": "Record: color=green, fruit=grape, city=rome\nGet color.\nAnswer: ", "answer": "green"}
+{"record_id": "2-7-5", "field": "color", "style": "only", "prompt": "Data: city=rome / fruit=grape / color=green\nReturn only the color.\nAnswer: ", "answer": "green"}
+{"record_id": "3-0-3", "field": "city", "style": "get", "prompt": "Record: city=lima, fruit=pear, color=pink\nGet city.\nAnswer: ", "answer": "lima"}
+{"record_id": "3-0-3", "field": "city", "style": "only", "prompt": "Data: city=lima / color=pink / fruit=pear\nReturn only the city.\nAnswer: ", "answer": "lima"}
+{"record_id": "3-0-3", "field": "fruit", "style": "get", "prompt": "Record: city=lima, color=pink, fruit=pear\nGet fruit.\nAnswer: ", "answer": "pear"}
+{"record_id": "3-0-3", "field": "fruit", "style": "only", "prompt": "Data: fruit=pear / city=lima / color=pink\nReturn only the fruit.\nAnswer: ", "answer": "pear"}
+{"record_id": "3-0-3", "field": "color", "style": "get", "prompt": "Record: fruit=pear, city=lima, color=pink\nGet color.\nAnswer: ", "answer": "pink"}
+{"record_id": "3-0-3", "field": "color", "style": "only", "prompt": "Data: fruit=pear / color=pink / city=lima\nReturn only the color.\nAnswer: ", "answer": "pink"}
+{"record_id": "3-1-2", "field": "city", "style": "get", "prompt": "Record: city=lima, color=gold, fruit=apple\nGet city.\nAnswer: ", "answer": "lima"}
+{"record_id": "3-1-2", "field": "city", "style": "only", "prompt": "Data: fruit=apple / city=lima / color=gold\nReturn only the city.\nAnswer: ", "answer": "lima"}
+{"record_id": "3-1-2", "field": "fruit", "style": "get", "prompt": "Record: fruit=apple, city=lima, color=gold\nGet fruit.\nAnswer: ", "answer": "apple"}
+{"record_id": "3-1-2", "field": "fruit", "style": "only", "prompt": "Data: fruit=apple / color=gold / city=lima\nReturn only the fruit.\nAnswer: ", "answer": "apple"}
+{"record_id": "3-1-2", "field": "color", "style": "get", "prompt": "Record: fruit=apple, color=gold, city=lima\nGet color.\nAnswer: ", "answer": "gold"}
+{"record_id": "3-1-2", "field": "color", "style": "only", "prompt": "Data: color=gold / city=lima / fruit=apple\nReturn only the color.\nAnswer: ", "answer": "gold"}
+{"record_id": "3-2-1", "field": "city", "style": "get", "prompt": "Record: fruit=mango, city=lima, color=blue\nGet city.\nAnswer: ", "answer": "lima"}
+{"record_id": "3-2-1", "field": "city", "style": "only", "prompt": "Data: fruit=mango / color=blue / city=lima\nReturn only the city.\nAnswer: ", "answer": "lima"}
+{"record_id": "3-2-1", "field": "fruit", "style": "get", "prompt": "Record: fruit=mango, color=blue, city=lima\nGet fruit.\nAnswer: ", "answer": "mango"}
+{"record_id": "3-2-1", "field": "fruit", "style": "only", "prompt": "Data: color=blue / city=lima / fruit=mango\nReturn only the fruit.\nAnswer: ", "answer": "mango"}
+{"record_id": "3-2-1", "field": "color", "style": "get", "prompt": "Record: color=blue, city=lima, fruit=mango\nGet color.\nAnswer: ", "answer": "blue"}
+{"record_id": "3-2-1", "field": "color", "style": "only", "prompt": "Data: color=blue / fruit=mango / city=lima\nReturn only the color.\nAnswer: ", "answer": "blue"}
+{"record_id": "3-3-0", "field": "city", "style": "get", "prompt": "Record: fruit=plum, color=red, city=lima\nGet city.\nAnswer: ", "answer": "lima"}
+{"record_id": "3-3-0", "field": "city", "style": "only", "prompt": "Data: color=red / city=lima / fruit=plum\nReturn only the city.\nAnswer: ", "answer": "lima"}
+{"record_id": "3-3-0", "field": "fruit", "style": "get", "prompt": "Record: color=red, city=lima, fruit=plum\nGet fruit.\nAnswer: ", "answer": "plum"}
+{"record_id": "3-3-0", "field": "fruit", "style": "only", "prompt": "Data: color=red / fruit=plum / city=lima\nReturn only the fruit.\nAnswer: ", "answer": "plum"}
+{"record_id": "3-3-0", "field": "color", "style": "get", "prompt": "Record: color=red, fruit=plum, city=lima\nGet color.\nAnswer: ", "answer": "red"}
+{"record_id": "3-3-0", "field": "color", "style": "only", "prompt": "Data: city=lima / fruit=plum / color=red\nReturn only the color.\nAnswer: ", "answer": "red"}
+{"record_id": "3-4-7", "field": "city", "style": "get", "prompt": "Record: city=lima, fruit=lime, color=white\nGet city.\nAnswer: ", "answer": "lima"}
+{"record_id": "3-4-7", "field": "city", "style": "only", "prompt": "Data: city=lima / color=white / fruit=lime\nReturn only the city.\nAnswer: ", "answer": "lima"}
+{"record_id": "3-4-7", "field": "fruit", "style": "get", "prompt": "Record: city=lima, color=white, fruit=lime\nGet fruit.\nAnswer: ", "answer": "lime"}
+{"record_id": "3-4-7", "field": "fruit", "style": "only", "prompt": "Data: fruit=lime / city=lima / color=white\nReturn only the fruit.\nAnswer: ", "answer": "lime"}
+{"record_id": "3-4-7", "field": "color", "style": "get", "prompt": "Record: fruit=lime, city=lima, color=white\nGet color.\nAnswer: ", "answer": "white"}
+{"record_id": "3-4-7", "field": "color", "style": "only", "prompt": "Data: fruit=lime / color=white / city=lima\nReturn only the color.\nAnswer: ", "answer": "white"}
+{"record_id": "3-5-6", "field": "city", "style": "get", "prompt": "Record: city=lima, color=black, fruit=peach\nGet city.\nAnswer: ", "answer": "lima"}
+{"record_id": "3-5-6", "field": "city", "style": "only", "prompt": "Data: fruit=peach / city=lima / color=black\nReturn only the city.\nAnswer: ", "answer": "lima"}
+{"record_id": "3-5-6", "field": "fruit", "style": "get", "prompt": "Record: fruit=peach, city=lima, color=black\nGet fruit.\nAnswer: ", "answer": "peach"}
+{"record_id": "3-5-6", "field": "fruit", "style": "only", "prompt": "Data: fruit=peach / color=black / city=lima\nReturn only the fruit.\nAnswer: ", "answer": "peach"}
+{"record_id": "3-5-6", "field": "color", "style": "get", "prompt": "Record: fruit=peach, color=black, city=lima\nGet color.\nAnswer: ", "answer": "black"}
+{"record_id": "3-5-6", "field": "color", "style": "only", "prompt": "Data: color=black / city=lima / fruit=peach\nReturn only the color.\nAnswer: ", "answer": "black"}
+{"record_id": "3-6-5", "field": "city", "style": "get", "prompt": "Record: fruit=kiwi, city=lima, color=green\nGet city.\nAnswer: ", "answer": "lima"}
+{"record_id": "3-6-5", "field": "city", "style": "only", "prompt": "Data: fruit=kiwi / color=green / city=lima\nReturn only the city.\nAnswer: ", "answer": "lima"}
+{"record_id": "3-6-5", "field": "fruit", "style": "get", "prompt": "Record: fruit=kiwi, color=green, city=lima\nGet fruit.\nAnswer: ", "answer": "kiwi"}
+{"record_id": "3-6-5", "field": "fruit", "style": "only", "prompt": "Data: color=green / city=lima / fruit=kiwi\nReturn only the fruit.\nAnswer: ", "answer": "kiwi"}
+{"record_id": "3-6-5", "field": "color", "style": "get", "prompt": "Record: color=green, city=lima, fruit=kiwi\nGet color.\nAnswer: ", "answer": "green"}
+{"record_id": "3-6-5", "field": "color", "style": "only", "prompt": "Data: color=green / fruit=kiwi / city=lima\nReturn only the color.\nAnswer: ", "answer": "green"}
+{"record_id": "3-7-4", "field": "city", "style": "get", "prompt": "Record: fruit=grape, color=gray, city=lima\nGet city.\nAnswer: ", "answer": "lima"}
+{"record_id": "3-7-4", "field": "city", "style": "only", "prompt": "Data: color=gray / city=lima / fruit=grape\nReturn only the city.\nAnswer: ", "answer": "lima"}
+{"record_id": "3-7-4", "field": "fruit", "style": "get", "prompt": "Record: color=gray, city=lima, fruit=grape\nGet fruit.\nAnswer: ", "answer": "grape"}
+{"record_id": "3-7-4", "field": "fruit", "style": "only", "prompt": "Data: color=gray / fruit=grape / city=lima\nReturn only the fruit.\nAnswer: ", "answer": "grape"}
+{"record_id": "3-7-4", "field": "color", "style": "get", "prompt": "Record: color=gray, fruit=grape, city=lima\nGet color.\nAnswer: ", "answer": "gray"}
+{"record_id": "3-7-4", "field": "color", "style": "only", "prompt": "Data: city=lima / fruit=grape / color=gray\nReturn only the color.\nAnswer: ", "answer": "gray"}
+{"record_id": "4-0-2", "field": "city", "style": "get", "prompt": "Record: city=delhi, fruit=pear, color=gold\nGet city.\nAnswer: ", "answer": "delhi"}
+{"record_id": "4-0-2", "field": "city", "style": "only", "prompt": "Data: city=delhi / color=gold / fruit=pear\nReturn only the city.\nAnswer: ", "answer": "delhi"}
+{"record_id": "4-0-2", "field": "fruit", "style": "get", "prompt": "Record: city=delhi, color=gold, fruit=pear\nGet fruit.\nAnswer: ", "answer": "pear"}
+{"record_id": "4-0-2", "field": "fruit", "style": "only", "prompt": "Data: fruit=pear / city=delhi / color=gold\nReturn only the fruit.\nAnswer: ", "answer": "pear"}
+{"record_id": "4-0-2", "field": "color", "style": "get", "prompt": "Record: fruit=pear, city=delhi, color=gold\nGet color.\nAnswer: ", "answer": "gold"}
+{"record_id": "4-0-2", "field": "color", "style": "only", "prompt": "Data: fruit=pear / color=gold / city=delhi\nReturn only the color.\nAnswer: ", "answer": "gold"}
+{"record_id": "4-1-1", "field": "city", "style": "get", "prompt": "Record: city=delhi, color=blue, fruit=apple\nGet city.\nAnswer: ", "answer": "delhi"}
+{"record_id": "4-1-1", "field": "city", "style": "only", "prompt": "Data: fruit=apple / city=delhi / color=blue\nReturn only the city.\nAnswer: ", "answer": "delhi"}
+{"record_id": "4-1-1", "field": "fruit", "style": "get", "prompt": "Record: fruit=apple, city=delhi, color=blue\nGet fruit.\nAnswer: ", "answer": "apple"}
+{"record_id": "4-1-1", "field": "fruit", "style": "only", "prompt": "Data: fruit=apple / color=blue / city=delhi\nReturn only the fruit.\nAnswer: ", "answer": "apple"}
+{"record_id": "4-1-1", "field": "color", "style": "get", "prompt": "Record: fruit=apple, color=blue, city=delhi\nGet color.\nAnswer: ", "answer": "blue"}
+{"record_id": "4-1-1", "field": "color", "style": "only", "prompt": "Data: color=blue / city=delhi / fruit=apple\nReturn only the color.\nAnswer: ", "answer": "blue"}
+{"record_id": "4-2-0", "field": "city", "style": "get", "prompt": "Record: fruit=mango, city=delhi, color=red\nGet city.\nAnswer: ", "answer": "delhi"}
+{"record_id": "4-2-0", "field": "city", "style": "only", "prompt": "Data: fruit=mango / color=red / city=delhi\nReturn only the city.\nAnswer: ", "answer": "delhi"}
+{"record_id": "4-2-0", "field": "fruit", "style": "get", "prompt": "Record: fruit=mango, color=red, city=delhi\nGet fruit.\nAnswer: ", "answer": "mango"}
+{"record_id": "4-2-0", "field": "fruit", "style": "only", "prompt": "Data: color=red / city=delhi / fruit=mango\nReturn only the fruit.\nAnswer: ", "answer": "mango"}
+{"record_id": "4-2-0", "field": "color", "style": "get", "prompt": "Record: color=red, city=delhi, fruit=mango\nGet color.\nAnswer: ", "answer": "red"}
+{"record_id": "4-2-0", "field": "color", "style": "only", "prompt": "Data: color=red / fruit=mango / city=delhi\nReturn only the color.\nAnswer: ", "answer": "red"}
+{"record_id": "4-3-7", "field": "city", "style": "get", "prompt": "Record: color=white, fruit=plum, city=delhi\nGet city.\nAnswer: ", "answer": "delhi"}
+{"record_id": "4-3-7", "field": "city", "style": "only", "prompt": "Data: city=delhi / fruit=plum / color=white\nReturn only the city.\nAnswer: ", "answer": "delhi"}
+{"record_id": "4-3-7", "field": "fruit", "style": "get", "prompt": "Record: city=delhi, fruit=plum, color=white\nGet fruit.\nAnswer: ", "answer": "plum"}
+{"record_id": "4-3-7", "field": "fruit", "style": "only", "prompt": "Data: city=delhi / color=white / fruit=plum\nReturn only the fruit.\nAnswer: ", "answer": "plum"}
+{"record_id": "4-3-7", "field": "color", "style": "get", "prompt": "Record: city=delhi, color=white, fruit=plum\nGet color.\nAnswer: ", "answer": "white"}
+{"record_id": "4-3-7", "field": "color", "style": "only", "prompt": "Data: fruit=plum / city=delhi / color=white\nReturn only the color.\nAnswer: ", "answer": "white"}
+{"record_id": "4-4-6", "field": "city", "style": "get", "prompt": "Record: city=delhi, fruit=lime, color=black\nGet city.\nAnswer: ", "answer": "delhi"}
+{"record_id": "4-4-6", "field": "city", "style": "only", "prompt": "Data: city=delhi / color=black / fruit=lime\nReturn only the city.\nAnswer: ", "answer": "delhi"}
+{"record_id": "4-4-6", "field": "fruit", "style": "get", "prompt": "Record: city=delhi, color=black, fruit=lime\nGet fruit.\nAnswer: ", "answer": "lime"}
+{"record_id": "4-4-6", "field": "fruit", "style": "only", "prompt": "Data: fruit=lime / city=delhi / color=black\nReturn only the fruit.\nAnswer: ", "answer": "lime"}
+{"record_id": "4-4-6", "field": "color", "style": "get", "prompt": "Record: fruit=lime, city=delhi, color=black\nGet color.\nAnswer: ", "answer": "black"}
+{"record_id": "4-4-6", "field": "color", "style": "only", "prompt": "Data: fruit=lime / color=black / city=delhi\nReturn only the color.\nAnswer: ", "answer": "black"}
+{"record_id": "4-5-5", "field": "city", "style": "get", "prompt": "Record: city=delhi, color=green, fruit=peach\nGet city.\nAnswer: ", "answer": "delhi"}
+{"record_id": "4-5-5", "field": "city", "style": "only", "prompt": "Data: fruit=peach / city=delhi / color=green\nReturn only the city.\nAnswer: ", "answer": "delhi"}
+{"record_id": "4-5-5", "field": "fruit", "style": "get", "prompt": "Record: fruit=peach, city=delhi, color=green\nGet fruit.\nAnswer: ", "answer": "peach"}
+{"record_id": "4-5-5", "field": "fruit", "style": "only", "prompt": "Data: fruit=peach / color=green / city=delhi\nReturn only the fruit.\nAnswer: ", "answer": "peach"}
+{"record_id": "4-5-5", "field": "color", "style": "get", "prompt": "Record: fruit=peach, color=green, city=delhi\nGet color.\nAnswer: ", "answer": "green"}
+{"record_id": "4-5-5", "field": "color", "style": "only", "prompt": "Data: color=green / city=delhi / fruit=peach\nReturn only the color.\nAnswer: ", "answer": "green"}
+{"record_id": "4-6-4", "field": "city", "style": "get", "prompt": "Record: fruit=kiwi, city=delhi, color=gray\nGet city.\nAnswer: ", "answer": "delhi"}
+{"record_id": "4-6-4", "field": "city", "style": "only", "prompt": "Data: fruit=kiwi / color=gray / city=delhi\nReturn only the city.\nAnswer: ", "answer": "delhi"}
+{"record_id": "4-6-4", "field": "fruit", "style": "get", "prompt": "Record: fruit=kiwi, color=gray, city=delhi\nGet fruit.\nAnswer: ", "answer": "kiwi"}
+{"record_id": "4-6-4", "field": "fruit", "style": "only", "prompt": "Data: color=gray / city=delhi / fruit=kiwi\nReturn only the fruit.\nAnswer: ", "answer": "kiwi"}
+{"record_id": "4-6-4", "field": "color", "style": "get", "prompt": "Record: color=gray, city=delhi, fruit=kiwi\nGet color.\nAnswer: ", "answer": "gray"}
+{"record_id": "4-6-4", "field": "color", "style": "only", "prompt": "Data: color=gray / fruit=kiwi / city=delhi\nReturn only the color.\nAnswer: ", "answer": "gray"}
+{"record_id": "4-7-3", "field": "city", "style": "get", "prompt": "Record: fruit=grape, color=pink, city=delhi\nGet city.\nAnswer: ", "answer": "delhi"}
+{"record_id": "4-7-3", "field": "city", "style": "only", "prompt": "Data: color=pink / city=delhi / fruit=grape\nReturn only the city.\nAnswer: ", "answer": "delhi"}
+{"record_id": "4-7-3", "field": "fruit", "style": "get", "prompt": "Record: color=pink, city=delhi, fruit=grape\nGet fruit.\nAnswer: ", "answer": "grape"}
+{"record_id": "4-7-3", "field": "fruit", "style": "only", "prompt": "Data: color=pink / fruit=grape / city=delhi\nReturn only the fruit.\nAnswer: ", "answer": "grape"}
+{"record_id": "4-7-3", "field": "color", "style": "get", "prompt": "Record: color=pink, fruit=grape, city=delhi\nGet color.\nAnswer: ", "answer": "pink"}
+{"record_id": "4-7-3", "field": "color", "style": "only", "prompt": "Data: city=delhi / fruit=grape / color=pink\nReturn only the color.\nAnswer: ", "answer": "pink"}
+{"record_id": "5-0-1", "field": "city", "style": "get", "prompt": "Record: city=paris, fruit=pear, color=blue\nGet city.\nAnswer: ", "answer": "paris"}
+{"record_id": "5-0-1", "field": "city", "style": "only", "prompt": "Data: city=paris / color=blue / fruit=pear\nReturn only the city.\nAnswer: ", "answer": "paris"}
+{"record_id": "5-0-1", "field": "fruit", "style": "get", "prompt": "Record: city=paris, color=blue, fruit=pear\nGet fruit.\nAnswer: ", "answer": "pear"}
+{"record_id": "5-0-1", "field": "fruit", "style": "only", "prompt": "Data: fruit=pear / city=paris / color=blue\nReturn only the fruit.\nAnswer: ", "answer": "pear"}
+{"record_id": "5-0-1", "field": "color", "style": "get", "prompt": "Record: fruit=pear, city=paris, color=blue\nGet color.\nAnswer: ", "answer": "blue"}
+{"record_id": "5-0-1", "field": "color", "style": "only", "prompt": "Data: fruit=pear / color=blue / city=paris\nReturn only the color.\nAnswer: ", "answer": "blue"}
+{"record_id": "5-1-0", "field": "city", "style": "get", "prompt": "Record: city=paris, color=red, fruit=apple\nGet city.\nAnswer: ", "answer": "paris"}
+{"record_id": "5-1-0", "field": "city", "style": "only", "prompt": "Data: fruit=apple / city=paris / color=red\nReturn only the city.\nAnswer: ", "answer": "paris"}
+{"record_id": "5-1-0", "field": "fruit", "style": "get", "prompt": "Record: fruit=apple, city=paris, color=red\nGet fruit.\nAnswer: ", "answer": "apple"}
+{"record_id": "5-1-0", "field": "fruit", "style": "only", "prompt": "Data: fruit=apple / color=red / city=paris\nReturn only the fruit.\nAnswer: ", "answer": "apple"}
+{"record_id": "5-1-0", "field": "color", "style": "get", "prompt": "Record: fruit=apple, color=red, city=paris\nGet color.\nAnswer: ", "answer": "red"}
+{"record_id": "5-1-0", "field": "color", "style": "only", "prompt": "Data: color=red / city=paris / fruit=apple\nReturn only the color.\nAnswer: ", "answer": "red"}
+{"record_id": "5-2-7", "field": "city", "style": "get", "prompt": "Record: color=white, city=paris, fruit=mango\nGet city.\nAnswer: ", "answer": "paris"}
+{"record_id": "5-2-7", "field": "city", "style": "only", "prompt": "Data: color=white / fruit=mango / city=paris\nReturn only the city.\nAnswer: ", "answer": "paris"}
+{"record_id": "5-2-7", "field": "fruit", "style": "get", "prompt": "Record: color=white, fruit=mango, city=paris\nGet fruit.\nAnswer: ", "answer": "mango"}
+{"record_id": "5-2-7", "field": "fruit", "style": "only", "prompt": "Data: city=paris / fruit=mango / color=white\nReturn only the fruit.\nAnswer: ", "answer": "mango"}
+{"record_id": "5-2-7", "field": "color", "style": "get", "prompt": "Record: city=paris, fruit=mango, color=white\nGet color.\nAnswer: ", "answer": "white"}
+{"record_id": "5-2-7", "field": "color", "style": "only", "prompt": "Data: city=paris / color=white / fruit=mango\nReturn only the color.\nAnswer: ", "answer": "white"}
+{"record_id": "5-3-6", "field": "city", "style": "get", "prompt": "Record: color=black, fruit=plum, city=paris\nGet city.\nAnswer: ", "answer": "paris"}
+{"record_id": "5-3-6", "field": "city", "style": "only", "prompt": "Data: city=paris / fruit=plum / color=black\nReturn only the city.\nAnswer: ", "answer": "paris"}
+{"record_id": "5-3-6", "field": "fruit", "style": "get", "prompt": "Record: city=paris, fruit=plum, color=black\nGet fruit.\nAnswer: ", "answer": "plum"}
+{"record_id": "5-3-6", "field": "fruit", "style": "only", "prompt": "Data: city=paris / color=black / fruit=plum\nReturn only the fruit.\nAnswer: ", "answer": "plum"}
+{"record_id": "5-3-6", "field": "color", "style": "get", "prompt": "Record: city=paris, color=black, fruit=plum\nGet color.\nAnswer: ", "answer": "black"}
+{"record_id": "5-3-6", "field": "color", "style": "only", "prompt": "Data: fruit=plum / city=paris / color=black\nReturn only the color.\nAnswer: ", "answer": "black"}
+{"record_id": "5-4-5", "field": "city", "style": "get", "prompt": "Record: city=paris, fruit=lime, color=green\nGet city.\nAnswer: ", "answer": "paris"}
+{"record_id": "5-4-5", "field": "city", "style": "only", "prompt": "Data: city=paris / color=green / fruit=lime\nReturn only the city.\nAnswer: ", "answer": "paris"}
+{"record_id": "5-4-5", "field": "fruit", "style": "get", "prompt": "Record: city=paris, color=green, fruit=lime\nGet fruit.\nAnswer: ", "answer": "lime"}
+{"record_id": "5-4-5", "field": "fruit", "style": "only", "prompt": "Data: fruit=lime / city=paris / color=green\nReturn only the fruit.\nAnswer: ", "answer": "lime"}
+{"record_id": "5-4-5", "field": "color", "style": "get", "prompt": "Record: fruit=lime, city=paris, color=green\nGet color.\nAnswer: ", "answer": "green"}
+{"record_id": "5-4-5", "field": "color", "style": "only", "prompt": "Data: fruit=lime / color=green / city=paris\nReturn only the color.\nAnswer: ", "answer": "green"}
+{"record_id": "5-5-4", "field": "city", "style": "get", "prompt": "Record: city=paris, color=gray, fruit=peach\nGet city.\nAnswer: ", "answer": "paris"}
+{"record_id": "5-5-4", "field": "city", "style": "only", "prompt": "Data: fruit=peach / city=paris / color=gray\nReturn only the city.\nAnswer: ", "answer": "paris"}
+{"record_id": "5-5-4", "field": "fruit", "style": "get", "prompt": "Record: fruit=peach, city=paris, color=gray\nGet fruit.\nAnswer: ", "answer": "peach"}
+{"record_id": "5-5-4", "field": "fruit", "style": "only", "prompt": "Data: fruit=peach / color=gray / city=paris\nReturn only the fruit.\nAnswer: ", "answer": "peach"}
+{"record_id": "5-5-4", "field": "color", "style": "get", "prompt": "Record: fruit=peach, color=gray, city=paris\nGet color.\nAnswer: ", "answer": "gray"}
+{"record_id": "5-5-4", "field": "color", "style": "only", "prompt": "Data: color=gray / city=paris / fruit=peach\nReturn only the color.\nAnswer: ", "answer": "gray"}
+{"record_id": "5-6-3", "field": "city", "style": "get", "prompt": "Record: fruit=kiwi, city=paris, color=pink\nGet city.\nAnswer: ", "answer": "paris"}
+{"record_id": "5-6-3", "field": "city", "style": "only", "prompt": "Data: fruit=kiwi / color=pink / city=paris\nReturn only the city.\nAnswer: ", "answer": "paris"}
+{"record_id": "5-6-3", "field": "fruit", "style": "get", "prompt": "Record: fruit=kiwi, color=pink, city=paris\nGet fruit.\nAnswer: ", "answer": "kiwi"}
+{"record_id": "5-6-3", "field": "fruit", "style": "only", "prompt": "Data: color=pink / city=paris / fruit=kiwi\nReturn only the fruit.\nAnswer: ", "answer": "kiwi"}
+{"record_id": "5-6-3", "field": "color", "style": "get", "prompt": "Record: color=pink, city=paris, fruit=kiwi\nGet color.\nAnswer: ", "answer": "pink"}
+{"record_id": "5-6-3", "field": "color", "style": "only", "prompt": "Data: color=pink / fruit=kiwi / city=paris\nReturn only the color.\nAnswer: ", "answer": "pink"}
+{"record_id": "5-7-2", "field": "city", "style": "get", "prompt": "Record: fruit=grape, color=gold, city=paris\nGet city.\nAnswer: ", "answer": "paris"}
+{"record_id": "5-7-2", "field": "city", "style": "only", "prompt": "Data: color=gold / city=paris / fruit=grape\nReturn only the city.\nAnswer: ", "answer": "paris"}
+{"record_id": "5-7-2", "field": "fruit", "style": "get", "prompt": "Record: color=gold, city=paris, fruit=grape\nGet fruit.\nAnswer: ", "answer": "grape"}
+{"record_id": "5-7-2", "field": "fruit", "style": "only", "prompt": "Data: color=gold / fruit=grape / city=paris\nReturn only the fruit.\nAnswer: ", "answer": "grape"}
+{"record_id": "5-7-2", "field": "color", "style": "get", "prompt": "Record: color=gold, fruit=grape, city=paris\nGet color.\nAnswer: ", "answer": "gold"}
+{"record_id": "5-7-2", "field": "color", "style": "only", "prompt": "Data: city=paris / fruit=grape / color=gold\nReturn only the color.\nAnswer: ", "answer": "gold"}
+{"record_id": "6-0-0", "field": "city", "style": "get", "prompt": "Record: city=cairo, fruit=pear, color=red\nGet city.\nAnswer: ", "answer": "cairo"}
+{"record_id": "6-0-0", "field": "city", "style": "only", "prompt": "Data: city=cairo / color=red / fruit=pear\nReturn only the city.\nAnswer: ", "answer": "cairo"}
+{"record_id": "6-0-0", "field": "fruit", "style": "get", "prompt": "Record: city=cairo, color=red, fruit=pear\nGet fruit.\nAnswer: ", "answer": "pear"}
+{"record_id": "6-0-0", "field": "fruit", "style": "only", "prompt": "Data: fruit=pear / city=cairo / color=red\nReturn only the fruit.\nAnswer: ", "answer": "pear"}
+{"record_id": "6-0-0", "field": "color", "style": "get", "prompt": "Record: fruit=pear, city=cairo, color=red\nGet color.\nAnswer: ", "answer": "red"}
+{"record_id": "6-0-0", "field": "color", "style": "only", "prompt": "Data: fruit=pear / color=red / city=cairo\nReturn only the color.\nAnswer: ", "answer": "red"}
+{"record_id": "6-1-7", "field": "city", "style": "get", "prompt": "Record: fruit=apple, color=white, city=cairo\nGet city.\nAnswer: ", "answer": "cairo"}
+{"record_id": "6-1-7", "field": "city", "style": "only", "prompt": "Data: color=white / city=cairo / fruit=apple\nReturn only the city.\nAnswer: ", "answer": "cairo"}
+{"record_id": "6-1-7", "field": "fruit", "style": "get", "prompt": "Record: color=white, city=cairo, fruit=apple\nGet fruit.\nAnswer: ", "answer": "apple"}
+{"record_id": "6-1-7", "field": "fruit", "style": "only", "prompt": "Data: color=white / fruit=apple / city=cairo\nReturn only the fruit.\nAnswer: ", "answer": "apple"}
+{"record_id": "6-1-7", "field": "color", "style": "get", "prompt": "Record: color=white, fruit=apple, city=cairo\nGet color.\nAnswer: ", "answer": "white"}
+{"record_id": "6-1-7", "field": "color", "style": "only", "prompt": "Data: city=cairo / fruit=apple / color=white\nReturn only the color.\nAnswer: ", "answer": "white"}
+{"record_id": "6-2-6", "field": "city", "style": "get", "prompt": "Record: color=black, city=cairo, fruit=mango\nGet city.\nAnswer: ", "answer": "cairo"}
+{"record_id": "6-2-6", "field": "city", "style": "only", "prompt": "Data: color=black / fruit=mango / city=cairo\nReturn only the city.\nAnswer: ", "answer": "cairo"}
+{"record_id": "6-2-6", "field": "fruit", "style": "get", "prompt": "Record: color=black, fruit=mango, city=cairo\nGet fruit.\nAnswer: ", "answer": "mango"}
+{"record_id": "6-2-6", "field": "fruit", "style": "only", "prompt": "Data: city=cairo / fruit=mango / color=black\nReturn only the fruit.\nAnswer: ", "answer": "mango"}
+{"record_id": "6-2-6", "field": "color", "style": "get", "prompt": "Record: city=cairo, fruit=mango, color=black\nGet color.\nAnswer: ", "answer": "black"}
+{"record_id": "6-2-6", "field": "color", "style": "only", "prompt": "Data: city=cairo / color=black / fruit=mango\nReturn only the color.\nAnswer: ", "answer": "black"}
+{"record_id": "6-3-5", "field": "city", "style": "get", "prompt": "Record: color=green, fruit=plum, city=cairo\nGet city.\nAnswer: ", "answer": "cairo"}
+{"record_id": "6-3-5", "field": "city", "style": "only", "prompt": "Data: city=cairo / fruit=plum / color=green\nReturn only the city.\nAnswer: ", "answer": "cairo"}
+{"record_id": "6-3-5", "field": "fruit", "style": "get", "prompt": "Record: city=cairo, fruit=plum, color=green\nGet fruit.\nAnswer: ", "answer": "plum"}
+{"record_id": "6-3-5", "field": "fruit", "style": "only", "prompt": "Data: city=cairo / color=green / fruit=plum\nReturn only the fruit.\nAnswer: ", "answer": "plum"}
+{"record_id": "6-3-5", "field": "color", "style": "get", "prompt": "Record: city=cairo, color=green, fruit=plum\nGet color.\nAnswer: ", "answer": "green"}
+{"record_id": "6-3-5", "field": "color", "style": "only", "prompt": "Data: fruit=plum / city=cairo / color=green\nReturn only the color.\nAnswer: ", "answer": "green"}
+{"record_id": "6-4-4", "field": "city", "style": "get", "prompt": "Record: city=cairo, fruit=lime, color=gray\nGet city.\nAnswer: ", "answer": "cairo"}
+{"record_id": "6-4-4", "field": "city", "style": "only", "prompt": "Data: city=cairo / color=gray / fruit=lime\nReturn only the city.\nAnswer: ", "answer": "cairo"}
+{"record_id": "6-4-4", "field": "fruit", "style": "get", "prompt": "Record: city=cairo, color=gray, fruit=lime\nGet fruit.\nAnswer: ", "answer": "lime"}
+{"record_id": "6-4-4", "field": "fruit", "style": "only", "prompt": "Data: fruit=lime / city=cairo / color=gray\nReturn only the fruit.\nAnswer: ", "answer": "lime"}
+{"record_id": "6-4-4", "field": "color", "style": "get", "prompt": "Record: fruit=lime, city=cairo, color=gray\nGet color.\nAnswer: ", "answer": "gray"}
+{"record_id": "6-4-4", "field": "color", "style": "only", "prompt": "Data: fruit=lime / color=gray / city=cairo\nReturn only the color.\nAnswer: ", "answer": "gray"}
+{"record_id": "6-5-3", "field": "city", "style": "get", "prompt": "Record: city=cairo, color=pink, fruit=peach\nGet city.\nAnswer: ", "answer": "cairo"}
+{"record_id": "6-5-3", "field": "city", "style": "only", "prompt": "Data: fruit=peach / city=cairo / color=pink\nReturn only the city.\nAnswer: ", "answer": "cairo"}
+{"record_id": "6-5-3", "field": "fruit", "style": "get", "prompt": "Record: fruit=peach, city=cairo, color=pink\nGet fruit.\nAnswer: ", "answer": "peach"}
+{"record_id": "6-5-3", "field": "fruit", "style": "only", "prompt": "Data: fruit=peach / color=pink / city=cairo\nReturn only the fruit.\nAnswer: ", "answer": "peach"}
+{"record_id": "6-5-3", "field": "color", "style": "get", "prompt": "Record: fruit=peach, color=pink, city=cairo\nGet color.\nAnswer: ", "answer": "pink"}
+{"record_id": "6-5-3", "field": "color", "style": "only", "prompt": "Data: color=pink / city=cairo / fruit=peach\nReturn only the color.\nAnswer: ", "answer": "pink"}
+{"record_id": "6-6-2", "field": "city", "style": "get", "prompt": "Record: fruit=kiwi, city=cairo, color=gold\nGet city.\nAnswer: ", "answer": "cairo"}
+{"record_id": "6-6-2", "field": "city", "style": "only", "prompt": "Data: fruit=kiwi / color=gold / city=cairo\nReturn only the city.\nAnswer: ", "answer": "cairo"}
+{"record_id": "6-6-2", "field": "fruit", "style": "get", "prompt": "Record: fruit=kiwi, color=gold, city=cairo\nGet fruit.\nAnswer: ", "answer": "kiwi"}
+{"record_id": "6-6-2", "field": "fruit", "style": "only", "prompt": "Data: color=gold / city=cairo / fruit=kiwi\nReturn only the fruit.\nAnswer: ", "answer": "kiwi"}
+{"record_id": "6-6-2", "field": "color", "style": "get", "prompt": "Record: color=gold, city=cairo, fruit=kiwi\nGet color.\nAnswer: ", "answer": "gold"}
+{"record_id": "6-6-2", "field": "color", "style": "only", "prompt": "Data: color=gold / fruit=kiwi / city=cairo\nReturn only the color.\nAnswer: ", "answer": "gold"}
+{"record_id": "6-7-1", "field": "city", "style": "get", "prompt": "Record: fruit=grape, color=blue, city=cairo\nGet city.\nAnswer: ", "answer": "cairo"}
+{"record_id": "6-7-1", "field": "city", "style": "only", "prompt": "Data: color=blue / city=cairo / fruit=grape\nReturn only the city.\nAnswer: ", "answer": "cairo"}
+{"record_id": "6-7-1", "field": "fruit", "style": "get", "prompt": "Record: color=blue, city=cairo, fruit=grape\nGet fruit.\nAnswer: ", "answer": "grape"}
+{"record_id": "6-7-1", "field": "fruit", "style": "only", "prompt": "Data: color=blue / fruit=grape / city=cairo\nReturn only the fruit.\nAnswer: ", "answer": "grape"}
+{"record_id": "6-7-1", "field": "color", "style": "get", "prompt": "Record: color=blue, fruit=grape, city=cairo\nGet color.\nAnswer: ", "answer": "blue"}
+{"record_id": "6-7-1", "field": "color", "style": "only", "prompt": "Data: city=cairo / fruit=grape / color=blue\nReturn only the color.\nAnswer: ", "answer": "blue"}
+{"record_id": "7-0-7", "field": "city", "style": "get", "prompt": "Record: fruit=pear, city=seoul, color=white\nGet city.\nAnswer: ", "answer": "seoul"}
+{"record_id": "7-0-7", "field": "city", "style": "only", "prompt": "Data: fruit=pear / color=white / city=seoul\nReturn only the city.\nAnswer: ", "answer": "seoul"}
+{"record_id": "7-0-7", "field": "fruit", "style": "get", "prompt": "Record: fruit=pear, color=white, city=seoul\nGet fruit.\nAnswer: ", "answer": "pear"}
+{"record_id": "7-0-7", "field": "fruit", "style": "only", "prompt": "Data: color=white / city=seoul / fruit=pear\nReturn only the fruit.\nAnswer: ", "answer": "pear"}
+{"record_id": "7-0-7", "field": "color", "style": "get", "prompt": "Record: color=white, city=seoul, fruit=pear\nGet color.\nAnswer: ", "answer": "white"}
+{"record_id": "7-0-7", "field": "color", "style": "only", "prompt": "Data: color=white / fruit=pear / city=seoul\nReturn only the color.\nAnswer: ", "answer": "white"}
+{"record_id": "7-1-6", "field": "city", "style": "get", "prompt": "Record: fruit=apple, color=black, city=seoul\nGet city.\nAnswer: ", "answer": "seoul"}
+{"record_id": "7-1-6", "field": "city", "style": "only", "prompt": "Data: color=black / city=seoul / fruit=apple\nReturn only the city.\nAnswer: ", "answer": "seoul"}
+{"record_id": "7-1-6", "field": "fruit", "style": "get", "prompt": "Record: color=black, city=seoul, fruit=apple\nGet fruit.\nAnswer: ", "answer": "apple"}
+{"record_id": "7-1-6", "field": "fruit", "style": "only", "prompt": "Data: color=black / fruit=apple / city=seoul\nReturn only the fruit.\nAnswer: ", "answer": "apple"}
+{"record_id": "7-1-6", "field": "color", "style": "get", "prompt": "Record: color=black, fruit=apple, city=seoul\nGet color.\nAnswer: ", "answer": "black"}
+{"record_id": "7-1-6", "field": "color", "style": "only", "prompt": "Data: city=seoul / fruit=apple / color=black\nReturn only the color.\nAnswer: ", "answer": "black"}
+{"record_id": "7-2-5", "field": "city", "style": "get", "prompt": "Record: color=green, city=seoul, fruit=mango\nGet city.\nAnswer: ", "answer": "seoul"}
+{"record_id": "7-2-5", "field": "city", "style": "only", "prompt": "Data: color=green / fruit=mango / city=seoul\nReturn only the city.\nAnswer: ", "answer": "seoul"}
+{"record_id": "7-2-5", "field": "fruit", "style": "get", "prompt": "Record: color=green, fruit=mango, city=seoul\nGet fruit.\nAnswer: ", "answer": "mango"}
+{"record_id": "7-2-5", "field": "fruit", "style": "only", "prompt": "Data: city=seoul / fruit=mango / color=green\nReturn only the fruit.\nAnswer: ", "answer": "mango"}
+{"record_id": "7-2-5", "field": "color", "style": "get", "prompt": "Record: city=seoul, fruit=mango, color=green\nGet color.\nAnswer: ", "answer": "green"}
+{"record_id": "7-2-5", "field": "color", "style": "only", "prompt": "Data: city=seoul / color=green / fruit=mango\nReturn only the color.\nAnswer: ", "answer": "green"}
+{"record_id": "7-3-4", "field": "city", "style": "get", "prompt": "Record: color=gray, fruit=plum, city=seoul\nGet city.\nAnswer: ", "answer": "seoul"}
+{"record_id": "7-3-4", "field": "city", "style": "only", "prompt": "Data: city=seoul / fruit=plum / color=gray\nReturn only the city.\nAnswer: ", "answer": "seoul"}
+{"record_id": "7-3-4", "field": "fruit", "style": "get", "prompt": "Record: city=seoul, fruit=plum, color=gray\nGet fruit.\nAnswer: ", "answer": "plum"}
+{"record_id": "7-3-4", "field": "fruit", "style": "only", "prompt": "Data: city=seoul / color=gray / fruit=plum\nReturn only the fruit.\nAnswer: ", "answer": "plum"}
+{"record_id": "7-3-4", "field": "color", "style": "get", "prompt": "Record: city=seoul, color=gray, fruit=plum\nGet color.\nAnswer: ", "answer": "gray"}
+{"record_id": "7-3-4", "field": "color", "style": "only", "prompt": "Data: fruit=plum / city=seoul / color=gray\nReturn only the color.\nAnswer: ", "answer": "gray"}
+{"record_id": "7-4-3", "field": "city", "style": "get", "prompt": "Record: city=seoul, fruit=lime, color=pink\nGet city.\nAnswer: ", "answer": "seoul"}
+{"record_id": "7-4-3", "field": "city", "style": "only", "prompt": "Data: city=seoul / color=pink / fruit=lime\nReturn only the city.\nAnswer: ", "answer": "seoul"}
+{"record_id": "7-4-3", "field": "fruit", "style": "get", "prompt": "Record: city=seoul, color=pink, fruit=lime\nGet fruit.\nAnswer: ", "answer": "lime"}
+{"record_id": "7-4-3", "field": "fruit", "style": "only", "prompt": "Data: fruit=lime / city=seoul / color=pink\nReturn only the fruit.\nAnswer: ", "answer": "lime"}
+{"record_id": "7-4-3", "field": "color", "style": "get", "prompt": "Record: fruit=lime, city=seoul, color=pink\nGet color.\nAnswer: ", "answer": "pink"}
+{"record_id": "7-4-3", "field": "color", "style": "only", "prompt": "Data: fruit=lime / color=pink / city=seoul\nReturn only the color.\nAnswer: ", "answer": "pink"}
+{"record_id": "7-5-2", "field": "city", "style": "get", "prompt": "Record: city=seoul, color=gold, fruit=peach\nGet city.\nAnswer: ", "answer": "seoul"}
+{"record_id": "7-5-2", "field": "city", "style": "only", "prompt": "Data: fruit=peach / city=seoul / color=gold\nReturn only the city.\nAnswer: ", "answer": "seoul"}
+{"record_id": "7-5-2", "field": "fruit", "style": "get", "prompt": "Record: fruit=peach, city=seoul, color=gold\nGet fruit.\nAnswer: ", "answer": "peach"}
+{"record_id": "7-5-2", "field": "fruit", "style": "only", "prompt": "Data: fruit=peach / color=gold / city=seoul\nReturn only the fruit.\nAnswer: ", "answer": "peach"}
+{"record_id": "7-5-2", "field": "color", "style": "get", "prompt": "Record: fruit=peach, color=gold, city=seoul\nGet color.\nAnswer: ", "answer": "gold"}
+{"record_id": "7-5-2", "field": "color", "style": "only", "prompt": "Data: color=gold / city=seoul / fruit=peach\nReturn only the color.\nAnswer: ", "answer": "gold"}
+{"record_id": "7-6-1", "field": "city", "style": "get", "prompt": "Record: fruit=kiwi, city=seoul, color=blue\nGet city.\nAnswer: ", "answer": "seoul"}
+{"record_id": "7-6-1", "field": "city", "style": "only", "prompt": "Data: fruit=kiwi / color=blue / city=seoul\nReturn only the city.\nAnswer: ", "answer": "seoul"}
+{"record_id": "7-6-1", "field": "fruit", "style": "get", "prompt": "Record: fruit=kiwi, color=blue, city=seoul\nGet fruit.\nAnswer: ", "answer": "kiwi"}
+{"record_id": "7-6-1", "field": "fruit", "style": "only", "prompt": "Data: color=blue / city=seoul / fruit=kiwi\nReturn only the fruit.\nAnswer: ", "answer": "kiwi"}
+{"record_id": "7-6-1", "field": "color", "style": "get", "prompt": "Record: color=blue, city=seoul, fruit=kiwi\nGet color.\nAnswer: ", "answer": "blue"}
+{"record_id": "7-6-1", "field": "color", "style": "only", "prompt": "Data: color=blue / fruit=kiwi / city=seoul\nReturn only the color.\nAnswer: ", "answer": "blue"}
+{"record_id": "7-7-0", "field": "city", "style": "get", "prompt": "Record: fruit=grape, color=red, city=seoul\nGet city.\nAnswer: ", "answer": "seoul"}
+{"record_id": "7-7-0", "field": "city", "style": "only", "prompt": "Data: color=red / city=seoul / fruit=grape\nReturn only the city.\nAnswer: ", "answer": "seoul"}
+{"record_id": "7-7-0", "field": "fruit", "style": "get", "prompt": "Record: color=red, city=seoul, fruit=grape\nGet fruit.\nAnswer: ", "answer": "grape"}
+{"record_id": "7-7-0", "field": "fruit", "style": "only", "prompt": "Data: color=red / fruit=grape / city=seoul\nReturn only the fruit.\nAnswer: ", "answer": "grape"}
+{"record_id": "7-7-0", "field": "color", "style": "get", "prompt": "Record: color=red, fruit=grape, city=seoul\nGet color.\nAnswer: ", "answer": "red"}
+{"record_id": "7-7-0", "field": "color", "style": "only", "prompt": "Data: city=seoul / fruit=grape / color=red\nReturn only the color.\nAnswer: ", "answer": "red"}

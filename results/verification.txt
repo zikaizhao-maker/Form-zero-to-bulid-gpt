@@ -1,0 +1,14 @@
+PASS  corpus SHA-256, byte-token round trip, disjoint full record groups, balanced field values
+PASS  right-shift alignment, first answer token and EOS supervision, padding masked
+PASS  pretrain test exact-match recount: 0/384
+PASS  pretrain unseen exact-match recount: 0/192
+PASS  pretrain CPU checkpoint load, parameter count, weight tying and causal invariance
+PASS  sft test exact-match recount: 384/384
+PASS  sft unseen exact-match recount: 54/192
+PASS  sft CPU checkpoint load, parameter count, weight tying and causal invariance
+PASS  scratch test exact-match recount: 308/384
+PASS  scratch unseen exact-match recount: 0/192
+PASS  scratch CPU checkpoint load, parameter count, weight tying and causal invariance
+PASS  CPU extraction CLI (oslo/pear/white, fruit): pear
+PASS  CPU extraction CLI (oslo/pear/white, color): white
+PASS  CPU text-completion CLI

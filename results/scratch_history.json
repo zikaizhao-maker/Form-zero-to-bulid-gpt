@@ -1,0 +1,78 @@
+{
+  "stage": "scratch",
+  "seed": 2026,
+  "device": "cpu",
+  "device_name": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "system": "Windows-11-10.0.26200-SP0",
+  "python": "3.13.5",
+  "torch": "2.9.1+cpu",
+  "cpu_threads": 8,
+  "elapsed_seconds": 57.07601109999996,
+  "parameters": 257952,
+  "config": {
+    "context": 96,
+    "width": 96,
+    "heads": 4,
+    "layers": 2,
+    "dropout": 0.1,
+    "vocab_size": 259
+  },
+  "steps": 850,
+  "batch_size": 48,
+  "peak_lr": 0.00055,
+  "warmup_steps": 60,
+  "best_val_loss": 0.1263184502493334,
+  "best_step": 850,
+  "history": [
+    {
+      "step": 0,
+      "train_loss": null,
+      "val_loss": 5.584610109110825
+    },
+    {
+      "step": 100,
+      "train_loss": 3.674161434173584,
+      "val_loss": 1.9908594712046266
+    },
+    {
+      "step": 200,
+      "train_loss": 1.5733283758163452,
+      "val_loss": 1.0888826530853302
+    },
+    {
+      "step": 300,
+      "train_loss": 0.9601361751556396,
+      "val_loss": 0.6123505933139161
+    },
+    {
+      "step": 400,
+      "train_loss": 0.6014173030853271,
+      "val_loss": 0.37511990606102324
+    },
+    {
+      "step": 500,
+      "train_loss": 0.4218595623970032,
+      "val_loss": 0.2674525384400182
+    },
+    {
+      "step": 600,
+      "train_loss": 0.3276287317276001,
+      "val_loss": 0.18715888927228577
+    },
+    {
+      "step": 700,
+      "train_loss": 0.2683236598968506,
+      "val_loss": 0.15402548339303213
+    },
+    {
+      "step": 800,
+      "train_loss": 0.23514938354492188,
+      "val_loss": 0.1352783227552667
+    },
+    {
+      "step": 850,
+      "train_loss": 0.2213076800107956,
+      "val_loss": 0.1263184502493334
+    }
+  ]
+}

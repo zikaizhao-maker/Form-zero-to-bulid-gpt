@@ -1,0 +1,123 @@
+{
+  "stage": "pretrain",
+  "seed": 2026,
+  "device": "cpu",
+  "device_name": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "system": "Windows-11-10.0.26200-SP0",
+  "python": "3.13.5",
+  "torch": "2.9.1+cpu",
+  "cpu_threads": 8,
+  "elapsed_seconds": 176.5310617999985,
+  "parameters": 257952,
+  "config": {
+    "context": 96,
+    "width": 96,
+    "heads": 4,
+    "layers": 2,
+    "dropout": 0.1,
+    "vocab_size": 259
+  },
+  "steps": 1800,
+  "batch_size": 48,
+  "peak_lr": 0.00065,
+  "warmup_steps": 60,
+  "best_val_loss": 2.0135460393332503,
+  "best_step": 1800,
+  "history": [
+    {
+      "step": 0,
+      "train_loss": null,
+      "val_loss": 5.571470359511317
+    },
+    {
+      "step": 100,
+      "train_loss": 3.944417715072632,
+      "val_loss": 2.765776852015457
+    },
+    {
+      "step": 200,
+      "train_loss": 2.605064630508423,
+      "val_loss": 2.4853260730880256
+    },
+    {
+      "step": 300,
+      "train_loss": 2.4855968952178955,
+      "val_loss": 2.4235492607407627
+    },
+    {
+      "step": 400,
+      "train_loss": 2.4373042583465576,
+      "val_loss": 2.3728231836569376
+    },
+    {
+      "step": 500,
+      "train_loss": 2.3923892974853516,
+      "val_loss": 2.3170127680410277
+    },
+    {
+      "step": 600,
+      "train_loss": 2.334083318710327,
+      "val_loss": 2.2465543769901464
+    },
+    {
+      "step": 700,
+      "train_loss": 2.2835440635681152,
+      "val_loss": 2.208357777788122
+    },
+    {
+      "step": 800,
+      "train_loss": 2.2430226802825928,
+      "val_loss": 2.1619657550229703
+    },
+    {
+      "step": 900,
+      "train_loss": 2.2115142345428467,
+      "val_loss": 2.1350724705063313
+    },
+    {
+      "step": 1000,
+      "train_loss": 2.1873619556427,
+      "val_loss": 2.1082969148605395
+    },
+    {
+      "step": 1100,
+      "train_loss": 2.158688545227051,
+      "val_loss": 2.0907787881466606
+    },
+    {
+      "step": 1200,
+      "train_loss": 2.1412458419799805,
+      "val_loss": 2.0715916439388358
+    },
+    {
+      "step": 1300,
+      "train_loss": 2.1296112537384033,
+      "val_loss": 2.056569846072782
+    },
+    {
+      "step": 1400,
+      "train_loss": 2.1118860244750977,
+      "val_loss": 2.0422496798218903
+    },
+    {
+      "step": 1500,
+      "train_loss": 2.1003386974334717,
+      "val_loss": 2.0304609995227345
+    },
+    {
+      "step": 1600,
+      "train_loss": 2.0842392444610596,
+      "val_loss": 2.0237752912453963
+    },
+    {
+      "step": 1700,
+      "train_loss": 2.0817785263061523,
+      "val_loss": 2.0207608486782425
+    },
+    {
+      "step": 1800,
+      "train_loss": 2.066220283508301,
+      "val_loss": 2.0135460393332503
+    }
+  ]
+}

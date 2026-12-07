@@ -1,0 +1,201 @@
+{
+  "corpus_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+  "corpus_bytes": {
+    "train": 1003856,
+    "val": 55780,
+    "test": 55758
+  },
+  "language_model": {
+    "random_init": {
+      "test_loss": 5.572906092091223,
+      "test_ppl": 263.197866151514
+    },
+    "pretrain": {
+      "test_loss": 2.035722690065868,
+      "test_ppl": 7.657784330865397
+    },
+    "sft": {
+      "test_loss": 7.595053331392329,
+      "test_ppl": 1988.3358893939885
+    },
+    "scratch": {
+      "test_loss": 6.826274382075405,
+      "test_ppl": 921.7503179679957
+    }
+  },
+  "sft_sizes": {
+    "train": 2304,
+    "val": 384,
+    "test": 384,
+    "unseen": 192
+  },
+  "task": {
+    "pretrain": {
+      "test": {
+        "overall": {
+          "correct": 0,
+          "total": 384
+        },
+        "city": {
+          "correct": 0,
+          "total": 128
+        },
+        "get": {
+          "correct": 0,
+          "total": 192
+        },
+        "only": {
+          "correct": 0,
+          "total": 192
+        },
+        "fruit": {
+          "correct": 0,
+          "total": 128
+        },
+        "color": {
+          "correct": 0,
+          "total": 128
+        }
+      },
+      "unseen": {
+        "overall": {
+          "correct": 0,
+          "total": 192
+        },
+        "city": {
+          "correct": 0,
+          "total": 64
+        },
+        "unseen": {
+          "correct": 0,
+          "total": 192
+        },
+        "fruit": {
+          "correct": 0,
+          "total": 64
+        },
+        "color": {
+          "correct": 0,
+          "total": 64
+        }
+      }
+    },
+    "sft": {
+      "test": {
+        "overall": {
+          "correct": 384,
+          "total": 384
+        },
+        "city": {
+          "correct": 128,
+          "total": 128
+        },
+        "get": {
+          "correct": 192,
+          "total": 192
+        },
+        "only": {
+          "correct": 192,
+          "total": 192
+        },
+        "fruit": {
+          "correct": 128,
+          "total": 128
+        },
+        "color": {
+          "correct": 128,
+          "total": 128
+        }
+      },
+      "unseen": {
+        "overall": {
+          "correct": 54,
+          "total": 192
+        },
+        "city": {
+          "correct": 20,
+          "total": 64
+        },
+        "unseen": {
+          "correct": 54,
+          "total": 192
+        },
+        "fruit": {
+          "correct": 32,
+          "total": 64
+        },
+        "color": {
+          "correct": 2,
+          "total": 64
+        }
+      }
+    },
+    "scratch": {
+      "test": {
+        "overall": {
+          "correct": 308,
+          "total": 384
+        },
+        "city": {
+          "correct": 110,
+          "total": 128
+        },
+        "get": {
+          "correct": 154,
+          "total": 192
+        },
+        "only": {
+          "correct": 154,
+          "total": 192
+        },
+        "fruit": {
+          "correct": 92,
+          "total": 128
+        },
+        "color": {
+          "correct": 106,
+          "total": 128
+        }
+      },
+      "unseen": {
+        "overall": {
+          "correct": 0,
+          "total": 192
+        },
+        "city": {
+          "correct": 0,
+          "total": 64
+        },
+        "unseen": {
+          "correct": 0,
+          "total": 192
+        },
+        "fruit": {
+          "correct": 0,
+          "total": 64
+        },
+        "color": {
+          "correct": 0,
+          "total": 64
+        }
+      }
+    }
+  },
+  "samples": [
+    {
+      "prefix": "BIONDELLO:\nFaith, nothing; but has l",
+      "random_init": "l\u0015����oo��\u0019�9��o�#��M\n\n�\n�x�a�ZZ\u001b��\u0003����\"�~����pЃФV�6\u000f|Z;a5a_�6v\f6\u00046�_�5��\\�_5{�ov�����R�i\u0004�aV��U�_F��aU�5U>\u0012��Ӊ娈��\u0004_�U\u001bF���a�??O?�d>Vp��F��\\UE\u001b��5>�g",
+      "pretrained": "if all the with which deat\nI mand bosoind sould ad in dextizaty yourphing made you but pronestion youu ie hish of wort that arncicksh dgome\nBe: my rany, see wic"
+    },
+    {
+      "prefix": "LUCENTIO:\nAt last, though long, our ",
+      "random_init": "\u0018>���R������`����Ǩ�v���p�\n��ĥ凒���*\u0018w��4\t[\u00180�7��c������b7��\u001b�UU�\u001b\\_+��__+���\\��\\�365�_�g#\u0004�\\g==��\\�p��_���aOŚ_\\��V����\u001b�OOO?_È�Ϭ�Ψa�5\u001b9_��\u001b���\u001b�\\\\�\u00036_g",
+      "pretrained": "is in one;\nI, houst shill in you's tarry.\n\nJULIET:\nThat this sing umpont thak word, hin sham\nGour mude us and gany your oum go to wuld eladst craie.\n\nKING MINIU"
+    },
+    {
+      "prefix": "Boatswain:\nDo you not hear him? You ",
+      "random_init": "��Ugg��d���ۓHB/��!!1E�\u001a\u001a�����M�\n�\"�7��|{E�D�\u001b''�\n�߻���ߥ��v�钬��OOo��U�#\u0004���5\u0004\u0004_+\t�g��Q��M��__�_�^a\u001b�U�\u001b=E\u001bF�5U\t��aE__\u001b\u0004E��ō5�5�a5v_5a��5�U�\f|\u001bv��g�\u0004�d>�6",
+      "pretrained": "notu swand word the on your it.\n\nDUKE KE\nWIOLARD IO:\nYor wast fort tis with mand the with lought this?\nISING NTIS ERY:\nI same that sid fith come to hight\nShat a"
+    }
+  ]
+}
